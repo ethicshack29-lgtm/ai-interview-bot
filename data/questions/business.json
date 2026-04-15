@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is the difference between B2B and B2C marketing? Give strategy differences.",
+    "ideal_answer": "B2B targets businesses — longer sales cycles, rational decisions, multiple stakeholders, focus on ROI/value. Channels: LinkedIn, content marketing, account-based marketing. B2C targets consumers — emotion-driven, faster decisions, mass channels (social media, TV, influencers), brand building. B2B deals usually larger; B2C volume-driven.",
+    "skill": "marketing",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Explain the 4Ps of marketing and how they interact.",
+    "ideal_answer": "Product (what you offer — features, brand, packaging), Price (strategy — cost-plus, value-based, competitive), Place (distribution channels — direct, retail, online), Promotion (communications — advertising, PR, social media, sales). They must be consistent and mutually reinforcing. A premium product needs premium pricing and selective distribution.",
+    "skill": "marketing",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is a SWOT analysis and how would you use it for strategic planning?",
+    "ideal_answer": "SWOT: Strengths (internal advantages), Weaknesses (internal limitations), Opportunities (external growth areas), Threats (external risks). Use: match strengths to opportunities, address weaknesses before threats materialise. Leads to SO (aggressive), ST (defensive), WO (turnaround), WT (survival) strategies.",
+    "skill": "business strategy",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Explain Porter's Five Forces framework.",
+    "ideal_answer": "Porter's Five Forces: 1. Threat of new entrants (entry barriers), 2. Bargaining power of suppliers, 3. Bargaining power of buyers, 4. Threat of substitutes, 5. Competitive rivalry. High forces = lower industry profitability. Used to assess industry attractiveness and competitive positioning strategy.",
+    "skill": "business strategy",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is customer segmentation and what methods are used?",
+    "ideal_answer": "Dividing customers into groups sharing characteristics to personalise marketing. Methods: demographic (age, income, gender), geographic (location), psychographic (lifestyle, values), behavioural (purchase history, usage), RFM (recency, frequency, monetary). Enables targeted messaging, product development, pricing strategies for each segment.",
+    "skill": "marketing",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is CAGR and how do you calculate it?",
+    "ideal_answer": "CAGR (Compound Annual Growth Rate) is the rate at which a metric grows from start to end value, assuming compounding. Formula: CAGR = (End/Start)^(1/n) - 1, where n = number of years. Used to smooth out volatility and compare growth across time periods and companies.",
+    "skill": "business",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How would you develop a go-to-market strategy for a new product?",
+    "ideal_answer": "1. Define target market and ICP. 2. Identify problem/value proposition. 3. Competitive analysis. 4. Choose channels (direct/partner/online). 5. Pricing strategy. 6. Positioning and messaging. 7. Sales and marketing alignment. 8. Launch plan with KPIs. 9. Feedback loops and iteration. Key: who, why, how, when, and success metrics.",
+    "skill": "marketing",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Explain the difference between leadership and management.",
+    "ideal_answer": "Management focuses on planning, organising, controlling resources and processes to achieve defined goals. Leadership inspires, motivates, and influences people toward a vision. Managers maintain; leaders innovate. Good organisations need both: managers ensure efficiency, leaders drive change and engagement. Great leaders often manage and great managers show leadership.",
+    "skill": "management",
+    "difficulty": "easy"
+  }
+]

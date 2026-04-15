@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the difference between an abstract class and an interface? When would you use each?",
+    "ideal_answer": "Abstract class can have concrete methods, instance variables, constructors. Interface defines a contract (abstract methods only pre-Java 8). Use abstract class for shared base behaviour and state. Use interface for multiple inheritance of type/behaviour. From Java 8+, interfaces can have default/static methods.",
+    "skill": "java",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Explain the difference between deep copy and shallow copy.",
+    "ideal_answer": "Shallow copy creates a new object but copies references to nested objects — changes to nested objects in the copy affect the original. Deep copy recursively copies all nested objects, creating completely independent copies. Python: copy.copy() vs copy.deepcopy(). Java: clone() can do either depending on implementation.",
+    "skill": "oop",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is a hash table and how does it handle collisions?",
+    "ideal_answer": "Hash table maps keys to values using a hash function that computes an array index. Collisions occur when two keys hash to same index. Resolution: separate chaining (linked list at each bucket) or open addressing (linear/quadratic probing, double hashing). Java HashMap uses chaining with tree (Java 8+) for large buckets.",
+    "skill": "data structures",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the time complexity of quicksort? When might it degrade to O(n²)?",
+    "ideal_answer": "Average case: O(n log n). Worst case: O(n²) when pivot always selects smallest or largest element (already sorted array with naive pivot). Best case: O(n log n). Space: O(log n) recursion stack. Mitigated with random pivot or median-of-three pivot selection.",
+    "skill": "algorithms",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Explain the SOLID principles of object-oriented design.",
+    "ideal_answer": "S: Single Responsibility — class has one reason to change. O: Open/Closed — open for extension, closed for modification. L: Liskov Substitution — subclass can replace superclass. I: Interface Segregation — many specific interfaces better than one general. D: Dependency Inversion — depend on abstractions, not concretions.",
+    "skill": "oop",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is REST API? Explain the key HTTP methods and their appropriate use.",
+    "ideal_answer": "REST is a stateless architectural style using HTTP. Methods: GET (retrieve resource, idempotent), POST (create resource), PUT (replace full resource, idempotent), PATCH (partial update), DELETE (remove resource, idempotent). Resources identified by URLs. Responses use standard HTTP status codes.",
+    "skill": "api",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Explain database indexing. What are clustered vs non-clustered indexes?",
+    "ideal_answer": "An index speeds up data retrieval at the cost of slower writes and extra storage. Clustered index defines physical storage order of rows — only one per table. Non-clustered index is a separate lookup pointer to the data. Use indexed columns in WHERE, JOIN, ORDER BY clauses for performance.",
+    "skill": "sql",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the difference between process and thread?",
+    "ideal_answer": "A process is an independent program with its own memory space, resources and address space. A thread is a lightweight unit of execution within a process, sharing the same memory. Processes are isolated (communication via IPC); threads share data directly but need synchronisation. Context switching is cheaper for threads.",
+    "skill": "operating systems",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is Docker and what problems does it solve?",
+    "ideal_answer": "Docker packages applications with all dependencies into lightweight, portable containers. Solves: 'works on my machine' problem, environment inconsistency, application isolation, faster deployment. Key concepts: image (read-only template), container (running instance), Dockerfile (build instructions), Docker Hub (registry).",
+    "skill": "docker",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Explain how garbage collection works in Java/Python.",
+    "ideal_answer": "Java uses generational GC — heap split into Young (Eden, Survivor), Old generations. Short-lived objects collected in minor GC; long-lived in major GC. G1 GC is the default from Java 9. Python uses reference counting — objects freed when refcount hits 0; cyclic GC handles reference cycles. Both are automatic but can cause pauses.",
+    "skill": "java",
+    "difficulty": "hard"
+  }
+]

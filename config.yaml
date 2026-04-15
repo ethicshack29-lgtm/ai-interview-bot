@@ -1,0 +1,18 @@
+cookie:
+  expiry_days: 7
+  key: ai_interview_bot_secret_key_2024
+  name: ai_interview_bot_auth
+credentials:
+  usernames:
+    admin:
+      email: admin@interviewbot.ai
+      name: Admin User
+      password: $2b$12$FeOBNAHxSRnP42ItKgFvyeARy.jYIAsB3iqTxHUo7N/JI0FU8D5ea
+      roles:
+      - admin
+    demo:
+      email: demo@interviewbot.ai
+      name: Demo Candidate
+      password: $2b$12$Dxx7In/Ge2p1UaiAecClKeJyUm28b4.jx0DRPVDvr.LZuEUWkbYKa
+      roles:
+      - user

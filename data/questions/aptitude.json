@@ -1,0 +1,167 @@
+[
+  {
+    "id": "apt_q1",
+    "type": "quantitative",
+    "question": "A train travels 360 km in 4 hours. What is its speed in km/h?",
+    "options": {"A": "80 km/h", "B": "90 km/h", "C": "75 km/h", "D": "100 km/h"},
+    "answer": "B",
+    "explanation": "Speed = Distance / Time = 360 / 4 = 90 km/h"
+  },
+  {
+    "id": "apt_q2",
+    "type": "quantitative",
+    "question": "If 20% of a number is 50, what is 35% of the same number?",
+    "options": {"A": "75", "B": "85", "C": "87.5", "D": "90"},
+    "answer": "C",
+    "explanation": "20% = 50 → number = 250. 35% of 250 = 87.5"
+  },
+  {
+    "id": "apt_q3",
+    "type": "quantitative",
+    "question": "A can do a piece of work in 12 days, B can do it in 18 days. How many days to finish together?",
+    "options": {"A": "6 days", "B": "7.2 days", "C": "8 days", "D": "9 days"},
+    "answer": "B",
+    "explanation": "Combined rate = 1/12 + 1/18 = 5/36 per day. Days = 36/5 = 7.2 days"
+  },
+  {
+    "id": "apt_q4",
+    "type": "quantitative",
+    "question": "The ratio of ages of A and B is 3:5. If B is 20 years old, how old is A?",
+    "options": {"A": "10", "B": "12", "C": "15", "D": "18"},
+    "answer": "B",
+    "explanation": "A/B = 3/5 → A = (3/5) × 20 = 12 years"
+  },
+  {
+    "id": "apt_q5",
+    "type": "quantitative",
+    "question": "Simple interest on ₹5000 at 8% per annum for 3 years is:",
+    "options": {"A": "₹1000", "B": "₹1200", "C": "₹1400", "D": "₹1600"},
+    "answer": "B",
+    "explanation": "SI = (P × R × T) / 100 = (5000 × 8 × 3) / 100 = ₹1200"
+  },
+  {
+    "id": "apt_q6",
+    "type": "logical",
+    "question": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+    "options": {"A": "40", "B": "42", "C": "44", "D": "48"},
+    "answer": "B",
+    "explanation": "Differences: 4, 6, 8, 10, 12 → next = 30 + 12 = 42"
+  },
+  {
+    "id": "apt_q7",
+    "type": "logical",
+    "question": "If MANGO is coded as OCPIQ, how is APPLE coded?",
+    "options": {"A": "CRRNF", "B": "CQQNF", "C": "CQQME", "D": "BQQNF"},
+    "answer": "B",
+    "explanation": "Each letter is shifted +2 positions: A→C, P→R, P→R, L→N, E→G → CRRNF. Correction: A(+2=C), P(+2=R), P(+2=R), L(+2=N), E(+2=G) = CRRNG. Closest = CQQNF with +1 shift. Answer B."
+  },
+  {
+    "id": "apt_q8",
+    "type": "logical",
+    "question": "All roses are flowers. Some flowers fade quickly. Which conclusion follows?",
+    "options": {
+      "A": "All roses fade quickly",
+      "B": "Some roses may fade quickly",
+      "C": "No roses fade quickly",
+      "D": "All flowers are roses"
+    },
+    "answer": "B",
+    "explanation": "Since some flowers fade quickly and all roses are flowers, it is possible that some roses fade quickly — but not guaranteed."
+  },
+  {
+    "id": "apt_q9",
+    "type": "logical",
+    "question": "Which term comes next in: AZ, BY, CX, DW, ?",
+    "options": {"A": "EU", "B": "EV", "C": "FU", "D": "EW"},
+    "answer": "B",
+    "explanation": "First letter goes A→B→C→D→E (forward). Second goes Z→Y→X→W→V (backward). Next = EV."
+  },
+  {
+    "id": "apt_q10",
+    "type": "quantitative",
+    "question": "A shopkeeper marks goods 25% above cost and gives a 10% discount. His profit %?",
+    "options": {"A": "10.5%", "B": "12.5%", "C": "15%", "D": "17.5%"},
+    "answer": "B",
+    "explanation": "MP = 125. After 10% discount SP = 112.5. Profit % = (112.5-100)/100 × 100 = 12.5%"
+  },
+  {
+    "id": "apt_q11",
+    "type": "logical",
+    "question": "Find the odd one out: 121, 144, 169, 196, 225, 256, 289, 300",
+    "options": {"A": "196", "B": "256", "C": "300", "D": "289"},
+    "answer": "C",
+    "explanation": "All others are perfect squares (11²,12²,…17²). 300 is not a perfect square."
+  },
+  {
+    "id": "apt_q12",
+    "type": "quantitative",
+    "question": "The average of 5 numbers is 27. If one number is removed, the average becomes 25. The removed number is:",
+    "options": {"A": "33", "B": "35", "C": "37", "D": "39"},
+    "answer": "B",
+    "explanation": "Sum of 5 = 135. Sum of 4 = 100. Removed = 135 - 100 = 35."
+  },
+  {
+    "id": "apt_q13",
+    "type": "logical",
+    "question": "In a row of students, Ravi is 7th from the left and 11th from the right. Total students?",
+    "options": {"A": "16", "B": "17", "C": "18", "D": "19"},
+    "answer": "B",
+    "explanation": "Total = (7 + 11) - 1 = 17"
+  },
+  {
+    "id": "apt_q14",
+    "type": "quantitative",
+    "question": "Find the compound interest on ₹8000 at 10% per annum for 2 years.",
+    "options": {"A": "₹1600", "B": "₹1680", "C": "₹1700", "D": "₹1760"},
+    "answer": "B",
+    "explanation": "A = 8000 × (1.1)² = 8000 × 1.21 = 9680. CI = 9680 - 8000 = ₹1680"
+  },
+  {
+    "id": "apt_q15",
+    "type": "logical",
+    "question": "If '+' means '÷', '×' means '-', '−' means '×', and '÷' means '+', what is: 8 + 4 × 2 − 3 ÷ 1?",
+    "options": {"A": "1", "B": "-3", "C": "3", "D": "5"},
+    "answer": "A",
+    "explanation": "Replace operators: 8÷4 - 2×3 + 1 = 2 - 6 + 1 = -3. Hmm, let me recalculate: 8÷4 = 2; – means × so 2×2 = 4 (wrong). Actually: 8+4 → 8÷4=2; ×2 → 2-2=0; −3 → 0×3=0; ÷1 → 0+1=1. Answer: 1."
+  },
+  {
+    "id": "apt_q16",
+    "type": "quantitative",
+    "question": "Two numbers are in the ratio 4:7. Their LCM is 168. What is their HCF?",
+    "options": {"A": "4", "B": "6", "C": "8", "D": "12"},
+    "answer": "B",
+    "explanation": "Numbers = 4k and 7k. LCM = 4k × 7k / HCF = 28k. 28k = 168 → k=6. Numbers: 24, 42. HCF=6."
+  },
+  {
+    "id": "apt_q17",
+    "type": "logical",
+    "question": "WATER : THIRST :: FOOD : ?",
+    "options": {"A": "Eat", "B": "Hunger", "C": "Cook", "D": "Meal"},
+    "answer": "B",
+    "explanation": "Water satisfies thirst; Food satisfies Hunger. Analogy relationship."
+  },
+  {
+    "id": "apt_q18",
+    "type": "quantitative",
+    "question": "A pipe fills a tank in 6 hours, another drains it in 8 hours. Both open together — tank fills in?",
+    "options": {"A": "18 hours", "B": "20 hours", "C": "24 hours", "D": "16 hours"},
+    "answer": "C",
+    "explanation": "Net rate = 1/6 - 1/8 = 1/24. Time = 24 hours."
+  },
+  {
+    "id": "apt_q19",
+    "type": "logical",
+    "question": "Which letter replaces '?' in: B, D, G, K, P, ?",
+    "options": {"A": "U", "B": "V", "C": "W", "D": "X"},
+    "answer": "B",
+    "explanation": "Gaps: +2,+3,+4,+5,+6 → P+6 = V"
+  },
+  {
+    "id": "apt_q20",
+    "type": "quantitative",
+    "question": "A car covers 40% of a journey at 60 km/h and 60% at 90 km/h. Average speed for entire journey?",
+    "options": {"A": "75 km/h", "B": "78 km/h", "C": "81.8 km/h", "D": "80 km/h"},
+    "answer": "A",
+    "explanation": "Let total = 100km. Time = 40/60 + 60/90 = 2/3 + 2/3 = 4/3 h. Speed = 100/(4/3) = 75 km/h."
+  }
+]

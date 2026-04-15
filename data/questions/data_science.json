@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Explain the difference between supervised and unsupervised learning.",
+    "ideal_answer": "Supervised learning uses labelled input-output pairs to train a model to predict outputs for new inputs. Examples: classification, regression. Unsupervised learning finds patterns in data without labels — clustering, dimensionality reduction. Key difference is the presence of a target/label variable during training.",
+    "skill": "machine learning",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is overfitting and how can you prevent it?",
+    "ideal_answer": "Overfitting occurs when a model learns noise and training data specifics, leading to poor generalisation. Prevention: regularisation (L1/L2), dropout, early stopping, cross-validation, data augmentation, pruning, simpler models, more training data.",
+    "skill": "machine learning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Explain the bias-variance tradeoff.",
+    "ideal_answer": "Bias is error from wrong assumptions (underfitting). Variance is error from sensitivity to training data (overfitting). High bias → simple model misses patterns. High variance → complex model memorises noise. Optimal model balances both for best generalisation on unseen data.",
+    "skill": "machine learning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is backpropagation and how does it train a neural network?",
+    "ideal_answer": "Backpropagation computes gradients of the loss function with respect to weights using the chain rule, propagating errors from output layer backward. Weights are updated via gradient descent to minimise loss. It is the core training algorithm for neural networks.",
+    "skill": "deep learning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Explain the difference between precision and recall and when to use each.",
+    "ideal_answer": "Precision = TP/(TP+FP) — how many predicted positives are correct. Recall = TP/(TP+FN) — how many actual positives were found. Use precision when false positives are costly (spam filtering). Use recall when false negatives are costly (cancer detection). F1-score balances both.",
+    "skill": "machine learning",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is regularisation in machine learning? Compare L1 and L2.",
+    "ideal_answer": "Regularisation adds a penalty to the loss to prevent overfitting. L1 (Lasso) adds sum of absolute weights — promotes sparsity, sets some weights to zero. L2 (Ridge) adds sum of squared weights — shrinks all weights, keeps all features. L1 is better for feature selection; L2 for multicollinear data.",
+    "skill": "machine learning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is a Transformer model and how does the attention mechanism work?",
+    "ideal_answer": "Transformers use self-attention to weigh relationships between all tokens in a sequence simultaneously, replacing recurrence. Attention computes Query, Key, Value matrices and uses softmax(QKᵀ/√d_k)V to weight values. This enables parallel processing and capturing long-range dependencies better than RNNs.",
+    "skill": "deep learning",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How would you handle imbalanced datasets in a classification problem?",
+    "ideal_answer": "Techniques: oversampling (SMOTE), undersampling, class weighting in loss, threshold tuning, ensemble methods (balanced random forest), use precision-recall curves instead of ROC-AUC, collect more minority class data. Choice depends on class imbalance severity and domain constraints.",
+    "skill": "data science",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Explain PCA (Principal Component Analysis) and when to use it.",
+    "ideal_answer": "PCA reduces dimensionality by projecting data onto orthogonal principal components that capture maximum variance. Steps: standardise, compute covariance matrix, find eigenvectors/eigenvalues, select top k components. Use for dimensionality reduction, visualisation, removing multicollinearity, speeding up ML training.",
+    "skill": "data science",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is feature engineering and why is it important?",
+    "ideal_answer": "Feature engineering transforms raw data into informative features that improve model performance. Techniques: creating interaction terms, binning, encoding categoricals (one-hot, label), scaling, date/time decomposition, polynomial features. Good features often matter more than model choice.",
+    "skill": "data science",
+    "difficulty": "medium"
+  }
+]

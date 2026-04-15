@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is the difference between NPV and IRR? Which is preferred for investment decisions?",
+    "ideal_answer": "NPV (Net Present Value) discounts all future cash flows at a given rate to find today's value — positive NPV adds value. IRR is the discount rate that makes NPV zero — represents the investment's return rate. NPV is generally preferred as it measures absolute value creation. IRR can give multiple values and may mislead with non-conventional cash flows.",
+    "skill": "finance",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Explain the concept of working capital and how it is managed.",
+    "ideal_answer": "Working capital = Current Assets - Current Liabilities. Represents short-term liquidity. Management involves optimising inventory (JIT), speeding receivables collection, extending payables within terms, and maintaining adequate cash reserves. Positive WC means ability to cover short-term obligations. Cash conversion cycle measures efficiency.",
+    "skill": "finance",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is EBITDA and why is it used?",
+    "ideal_answer": "EBITDA = Earnings Before Interest, Taxes, Depreciation, and Amortisation. Measures a company's core operational profitability before financing and accounting decisions. Used for: comparing companies across capital structures and tax jurisdictions, valuation multiples (EV/EBITDA), assessing debt serviceability. Limitation: excludes capital expenditure.",
+    "skill": "finance",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Explain the difference between accrual basis and cash basis accounting.",
+    "ideal_answer": "Accrual basis records revenue when earned and expenses when incurred, regardless of cash movement. Cash basis records only actual cash receipts/payments. GAAP requires accrual for most companies. Accrual provides more accurate financial picture; cash basis is simpler for small businesses and shows true liquidity.",
+    "skill": "accounting",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is financial leverage and how does it affect risk and return?",
+    "ideal_answer": "Financial leverage is using debt to finance assets. It amplifies both gains and losses — higher leverage boosts ROE in good times but magnifies losses and bankruptcy risk in bad times. Measured by Debt/Equity ratio or Interest Coverage ratio. Optimal leverage balances tax shield of debt against financial distress cost.",
+    "skill": "finance",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Walk me through a DCF (Discounted Cash Flow) valuation.",
+    "ideal_answer": "1. Project free cash flows (FCF = EBIT(1-t) + D&A - CapEx - ΔNWC) for 5-10 years. 2. Estimate terminal value (Gordon Growth or exit multiple). 3. Discount all cash flows at WACC. 4. Sum PV of FCFs + PV terminal value = Enterprise Value. 5. Subtract net debt to get equity value. 6. Divide by shares for intrinsic value per share.",
+    "skill": "finance",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the difference between a balance sheet, income statement, and cash flow statement?",
+    "ideal_answer": "Balance sheet: snapshot of assets, liabilities, equity at a point in time. Income statement: revenues, expenses, profit over a period (accrual). Cash flow statement: actual cash inflows/outflows in operating, investing, financing activities. Together they give the complete financial picture. Net income reconciles via cash flow statement.",
+    "skill": "accounting",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are derivatives? Give examples and explain hedging.",
+    "ideal_answer": "Derivatives are financial instruments deriving value from an underlying asset (stock, currency, commodity, interest rate). Types: futures (standardised forward), options (right not obligation), swaps (exchange cash flows), forwards (OTC customised). Hedging uses derivatives to offset risk — e.g., airline buys oil futures to lock in fuel cost.",
+    "skill": "finance",
+    "difficulty": "hard"
+  }
+]
